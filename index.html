@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio Profesional [Nama Anda]">
+    <title>Portofolio Saya - Profesional</title>
+ 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+ 
+    <style>
+ 
+        :root {
+ 
+            --bg-body: #1a1b1e;     
+            --bg-surface: #25262b;  
+            --accent: #fcc419;      
+            --text-primary: #ffffff;  
+            --text-secondary: #adb5bd;
+ 
+ 
+            --section-gap: 80px;
+            --border-radius: 8px;
+ 
+ 
+            --anim-speed: 0.6s;
+            --anim-curve: cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+ 
+ 
+        body {
+            background-color: var(--bg-body);
+            color: var(--text-primary);
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+ 
+        a { text-decoration: none; color: inherit; transition: 0.3s; }
+ 
+        .text-accent { color: var(--accent); }
+        .text-muted-custom { color: var(--text-secondary); }
+        .fw-extra-bold { font-weight: 700; }
+ 
+        .section-label {
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 1rem;
+            display: block;
+            font-weight: 600;
+        }
+ 
+ 
+ 
+        .navbar {
+            background: rgba(26, 27, 30, 0.85);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        .navbar-brand i { color: var(--accent); font-size: 1.5rem; }
+        .nav-link { font-size: 0.9rem; color: var(--text-secondary) !important; }
+        .nav-link:hover, .nav-link.active { color: var(--accent) !important; }
+ 
+        .btn-link-accent {
+            color: var(--accent);
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .btn-link-accent:hover { color: #fff; transform: translateX(5px); }
+ 
+        .hero-img-wrapper {
+            height: 500px;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            position: relative;
+        }
+        .hero-img {
+            max-height: 100%;
+            width: auto;
+            -webkit-mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+            mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+            filter: contrast(1.1);
+        }
+ 
+        .stat-item h3 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--accent);
+            line-height: 1;
+            margin-bottom: 0;
+        }
+        .stat-item p {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin: 0;
+        }
+ 
+        .info-card {
+            background: var(--bg-surface);
+            padding: 2.5rem;
+            height: 100%;
+            transition: all 0.3s var(--anim-curve);
+            border: 1px solid rgba(255,255,255,0.03);
+        }
+        .info-card:hover {
+            transform: translateY(-10px);
+            border-color: rgba(255,255,255,0.1);
+        }
+        .info-card.highlight {
+            background: var(--accent);
+            color: #1a1b1e;
+        }
+        .info-card.highlight .text-muted-custom { color: #333; }
+        .info-card i { font-size: 2rem; margin-bottom: 1.5rem; display: block; }
+ 
+        .social-link {
+            font-size: 1.25rem;
+            margin-right: 1.5rem;
+            color: var(--text-secondary);
+        }
+        .social-link:hover { color: var(--accent); }
+ 
+        @media (max-width: 991px) {
+            .hero-title { font-size: 3rem; text-align: center; }
+            .hero-intro { text-align: center; margin-top: 2rem; }
+            .hero-img-wrapper { height: 400px; margin: 2rem 0; }
+            .social-box { justify-content: center; display: flex; }
+ 
+            .order-mobile-1 { order: 1; } 
+            .order-mobile-2 { order: 2; }
+            .order-mobile-3 { order: 3; }
+        }
+    </style>
+</head>
+<body>
+ 
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="bi bi-person-circle"></i></a>
+            <button class="navbar-toggler navbar-dark border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navContent">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+ 
+    <main class="container" style="margin-top: 100px;">
+ 
+        <section id="home" class="row align-items-center mb-5">
+ 
+            <div class="col-lg-4 order-mobile-1 text-lg-start text-center">
+                <h1 class="display-3 fw-extra-bold lh-1">
+                    zaky<br>nail<span class="text-accent">.</span>
+                </h1>
+                <div style="width: 60px; height: 5px; background: var(--accent); margin: 20px 0 30px 0; display: inline-block;"></div>
+ 
+                <div class="social-box mt-4">
+                    <a href="#" class="social-link"><i class="bi bi-github"></i></a>
+                    <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+                </div>
+            </div>
+ 
+            <div class="col-lg-4 order-mobile-2 px-0">
+                <div class="hero-img-wrapper">
+                    <img src="foto.png" alt="Foto Profil" class="hero-img" width="60%">
+                </div>
+            </div>
+ 
+            <div class="col-lg-4 order-mobile-3 hero-intro">
+                <span class="section-label">Hello, World!</span>
+                <h3 class="fw-bold mb-3">Software Engineer & Creative Problem Solver.</h3>
+                <p class="text-muted-custom">
+                    Saya mengkhususkan diri dalam membangun aplikasi web yang modern, cepat, dan efisien. Berbasis di Jakarta, siap berkolaborasi secara global.
+                </p>
+                <a href="#contact" class="btn-link-accent">Download CV <i class="bi bi-download"></i></a>
+            </div>
+        </section>
+ 
+        <hr style="border-color: rgba(255,255,255,0.1); margin: 3rem 0;">
+ 
+        <section id="about" class="row py-5 align-items-center">
+            <div class="col-lg-5 mb-5 mb-lg-0">
+                <span class="section-label">Let's Connect</span>
+                <h2 class="fw-bold mb-3">Open for Collaboration.</h2>
+                <p class="text-muted-custom mb-4">
+                    Punya ide proyek menarik atau ingin sekadar berdiskusi tentang teknologi? Jangan ragu untuk menghubungi saya.
+                </p>
+                <a href="mailto:email@anda.com" class="btn-link-accent fs-5">
+                    email@anda.com <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+ 
+            <div class="col-lg-6 offset-lg-1">
+                <blockquote class="fs-5 mb-5 fst-italic text-white-50">
+                    "Code is like humor. When you have to explain it, it’s bad."
+                </blockquote>
+ 
+                <div class="d-flex gap-5">
+                    <div class="stat-item d-flex align-items-center gap-3">
+                        <h3>5+</h3>
+                        <p>Tahun<br>Pengalaman</p>
+                    </div>
+                    <div class="stat-item d-flex align-items-center gap-3">
+                        <h3>20+</h3>
+                        <p>Proyek<br>Selesai</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+ 
+        <section id="skills" class="row g-0 pb-5 mb-5">
+            <div class="col-md-4">
+                <div class="info-card highlight">
+                    <i class="bi bi-code-slash"></i> <h4 class="fw-bold">Frontend<br>Development.</h4>
+                    <p class="mt-3 mb-0 small text-muted-custom">React, Vue, Tailwind</p>
+                </div>
+            </div>
+ 
+            <div class="col-md-4">
+                <div class="info-card">
+                    <i class="bi bi-server text-white"></i> <h4 class="fw-bold mt-3">Backend<br>Systems.</h4>
+                    <p class="text-muted-custom mt-3 mb-0 small">Node.js, Laravel, SQL</p>
+                </div>
+            </div>
+ 
+            <div class="col-md-4">
+                <div class="info-card">
+                    <i class="bi bi-palette text-white"></i> <h4 class="fw-bold mt-3">UI/UX<br>Design.</h4>
+                    <p class="text-muted-custom mt-3 mb-0 small">Figma, Prototyping</p>
+                </div>
+            </div>
+        </section>
+ 
+    </main>
+ 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
